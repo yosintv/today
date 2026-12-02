@@ -11,7 +11,7 @@
         },
         "Launch": {
             "Announced": "2026, November 03",
-            "Status": "Coming soon. Exp. release 2026, November"
+            "Status": "Available. Released 2026, December 02"
         },
         "Body": {
             "Dimensions": "157.8 x 74.5 x 7.8 mm (6.21 x 2.93 x 0.31 in)",
@@ -67,7 +67,8 @@
         },
         "Misc": {
             "Colors": "Chill Green, Sparkling Gold",
-            "Models": "V2624"
+            "Models": "V2624",
+            "Price": "About 530 EUR"
         }
     }
 }
