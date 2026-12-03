@@ -33,12 +33,12 @@
         },
         "Memory": {
             "Card slot": "No",
-            "Internal": "128GB 8GB RAM, 256GB 8GB RAM",
+            "Internal": "128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM",
             "\u00a0": "UFS 3.1"
         },
         "Main Camera": {
             "Dual": "50 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 4.5)\r\n50 MP, f/2.1, 120\u02da (ultrawide), AF",
-            "Features": "Ring-LED flash, HDR, panorama",
+            "Features": "Zeiss optics, Ring-LED flash, HDR, panorama",
             "Video": "4K, 1080p, gyro-EIS, OIS"
         },
         "Selfie camera": {
@@ -63,10 +63,10 @@
         },
         "Battery": {
             "Type": "Si/C Li-Ion 7000 mAh",
-            "Charging": "90W wired, 100% in 60 min\r\nReverse wired\r\nBypass Charging"
+            "Charging": "90W wired, 50% in 29 min, 100% in 60 min\r\nReverse wired\r\nBypass Charging"
         },
         "Misc": {
-            "Colors": "Chill Green, Sparkling Gold",
+            "Colors": "Chill Green (Aspire Green), Sparkling Gold, Elite Red, Bold Black",
             "Models": "V2624",
             "Price": "About 530 EUR"
         }
