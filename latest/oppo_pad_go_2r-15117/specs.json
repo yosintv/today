@@ -9,12 +9,12 @@
             "Speed": "HSPA, LTE"
         },
         "Launch": {
-            "Announced": "Expected announcement 2026, December 09",
-            "Status": "Rumored. Exp. release 2026, December"
+            "Announced": "2026, December 09",
+            "Status": "Coming soon. Exp. release 2026, December 16"
         },
         "Body": {
             "Dimensions": "284 x 195.2 x 6.5 mm (11.18 x 7.69 x 0.26 in)",
-            "Weight": "-",
+            "Weight": "618 g (1.36 lb)",
             "SIM": "Nano-SIM",
             "\u00a0": "Stylus support"
         },
@@ -31,7 +31,7 @@
         },
         "Memory": {
             "Card slot": "microSDXC",
-            "Internal": "128GB 6GB RAM",
+            "Internal": "64GB 4GB RAM, 128GB 6GB RAM",
             "\u00a0": "UFS 2.2"
         },
         "Main Camera": {
@@ -63,7 +63,9 @@
             "Charging": "45W wired, 45W UFCS, 45W PPS, 13.5W PD\r\n27W reverse wired"
         },
         "Misc": {
-            "Colors": "Frost Silver"
+            "Colors": "Shadow Gray, Frost Silver",
+            "Models": "OPD2607, OPD2608",
+            "Price": "About 280 EUR"
         }
     }
 }
