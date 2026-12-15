@@ -10,7 +10,7 @@
         },
         "Launch": {
             "Announced": "2026, November 23",
-            "Status": "Coming soon. Exp. release 2026, December 07"
+            "Status": "Available. Released 2026, December 07"
         },
         "Body": {
             "Dimensions": "179.7 x 84.1 x 19.8 mm (7.07 x 3.31 x 0.78 in)",
@@ -66,13 +66,14 @@
         },
         "Misc": {
             "Colors": "Black",
-            "Price": "About 430 EUR"
+            "Price": "$\u2009599.99 / \u00a3\u2009419.99 / \u20ac\u2009447.99"
         },
         "EU LABEL": {
             "Energy": "Class A",
             "Battery": "139:02h endurance, 1000 cycles",
             "Free fall": "Class A (300 falls)",
             "Repairability": "Class B"
-        }
+        },
+        "General": {}
     }
 }
