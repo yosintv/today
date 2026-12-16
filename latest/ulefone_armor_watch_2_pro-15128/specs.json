@@ -1,0 +1,60 @@
+{
+    "device_image_url": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-watch2-pro.jpg",
+    "specifications": {
+        "Network": {
+            "Technology": "No cellular connectivity",
+            "2G bands": " N/A",
+            "3G bands": " N/A",
+            "4G bands": " N/A",
+            "GPRS": "No",
+            "EDGE": "No"
+        },
+        "Launch": {
+            "Announced": "2026, December",
+            "Status": "Available. Released 2026, December"
+        },
+        "Body": {
+            "Dimensions": "57.5 x 51.9 x 14 mm (2.26 x 2.04 x 0.55 in)",
+            "Weight": "56.7 g (2.01 oz)",
+            "SIM": "No",
+            "\u00a0": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\r\nMIL-STD-810H compliant\r\nWaterproof (5ATM)"
+        },
+        "Display": {
+            "Type": "AMOLED, 600 nits",
+            "Size": "1.43 inches",
+            "Resolution": "466 x 466 pixels (~461 ppi density)",
+            "Protection": "Corning Gorilla Glass 3"
+        },
+        "Platform": {
+            "OS": "Proprietary OS"
+        },
+        "Memory": {
+            "Card slot": "No",
+            "Internal": "256MB 4MB RAM"
+        },
+        "Camera": {
+            "\u00a0": "No"
+        },
+        "Sound": {
+            "Loudspeaker ": "Yes",
+            "3.5mm jack ": "No"
+        },
+        "Comms": {
+            "WLAN": "No",
+            "Bluetooth": "5.3",
+            "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+            "NFC": "No",
+            "Radio": "No",
+            "USB": "No"
+        },
+        "Features": {
+            "Sensors": "Accelerometer, compass, heart rate, SpO2, altimeter, barometer"
+        },
+        "Battery": {
+            "Type": "Li-Po 500 mAh"
+        },
+        "Misc": {
+            "Colors": "Black"
+        }
+    }
+}
