@@ -1,0 +1,72 @@
+{
+    "device_image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-pad3-.jpg",
+    "specifications": {
+        "Network": {
+            "Technology": "GSM / HSPA / LTE",
+            "2G bands": "GSM 850 / 900 / 1800 / 1900 - cellular model only",
+            "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - cellular model only",
+            "4G bands": " LTE - cellular model only",
+            "Speed": "HSPA, LTE - cellular model only"
+        },
+        "Launch": {
+            "Announced": "2026, December 18",
+            "Status": "Available. Released 2026, December 18"
+        },
+        "Body": {
+            "Dimensions": "254.6 x 166.2 x 7.4 mm (10.02 x 6.54 x 0.29 in)",
+            "Weight": "522 g (1.15 lb)",
+            "SIM": "Yes (cellular model only)",
+            "\u00a0": "Stylus support\n"
+        },
+        "Display": {
+            "Type": "IPS LCD, 1B colors, 90Hz, 600 nits (HBM)",
+            "Size": "11.0 inches, 350.9 cm2 (~82.9% screen-to-body ratio)",
+            "Resolution": "1600 x 2560 pixels, 16:10 ratio (~274 ppi density)"
+        },
+        "Platform": {
+            "OS": "Android 16, HyperOS 3",
+            "Chipset": "Mediatek Helio G100 Ultra (6 nm)",
+            "CPU": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+            "GPU": "Mali-G57 MC2"
+        },
+        "Memory": {
+            "Card slot": "microSDXC",
+            "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM",
+            "\u00a0": "UFS 2.2"
+        },
+        "Main Camera": {
+            "Single": "8 MP, f/2.0, (wide), 1/4.0\", 1.12\u00b5m",
+            "Features": "HDR",
+            "Video": "1080p@30fps"
+        },
+        "Selfie camera": {
+            "Single": "5 MP, f/2.2, (wide), 1/5.0\", 1.12\u00b5m",
+            "Features": "HDR",
+            "Video": "1080p@30fps"
+        },
+        "Sound": {
+            "Loudspeaker ": "Yes, with stereo speakers (4 speakers, with Dolby Atmos)",
+            "3.5mm jack ": "Yes",
+            "\u00a0": "24-bit/192kHz Hi-Res audio"
+        },
+        "Comms": {
+            "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+            "Bluetooth": "5.3, A2DP, LE, aptX HD",
+            "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS (cellular model only)",
+            "NFC": "No",
+            "Radio": "FM radio",
+            "USB": "USB Type-C 2.0, OTG"
+        },
+        "Features": {
+            "Sensors": "Accelerometer, gyro/compass (cellular model only)"
+        },
+        "Battery": {
+            "Type": "Li-Po 10000 mAh",
+            "Charging": "18W wired, PD2, QC2.0"
+        },
+        "Misc": {
+            "Colors": "Gray, Silver, Pink",
+            "Price": "About 250 EUR"
+        }
+    }
+}
