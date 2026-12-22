@@ -16,11 +16,12 @@
         "Body": {
             "Dimensions": "163.5 x 78.3 x 8.6 mm (6.44 x 3.08 x 0.34 in)",
             "Weight": "225 g (7.94 oz)",
+            "Build": "Glass front (Gorilla Glass Victus 2), plastic frame, plastic back",
             "SIM": "Nano-SIM + Nano-SIM",
-            "\u00a0": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\r\nManufacturer-rated water-resistance (up to 2m for 72 hours)\r\nDrop resistant up to 3m"
+            "\u00a0": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\r\nManufacturer-rated water-resistance (up to 2m for 120 hours)\r\nDrop resistant up to 3m"
         },
         "Display": {
-            "Type": "AMOLED, 68B colors, 120Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1060 nits (typ), 3500 nits (peak)",
+            "Type": "AMOLED, 68B colors, 120Hz, 3840Hz PWM, HDR Vivid, HDR10+, Dolby Vision, 1060 nits (typ), 2000 nits (HBM), 3500 nits (peak)",
             "Size": "6.83 inches, 114.5 cm2 (~89.5% screen-to-body ratio)",
             "Resolution": "1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density)",
             "Protection": "Corning Gorilla Glass Victus 2"
@@ -47,7 +48,8 @@
         },
         "Sound": {
             "Loudspeaker ": "Yes, with stereo speakers",
-            "3.5mm jack ": "No"
+            "3.5mm jack ": "No",
+            "\u00a0": "24-bit/192kHz Hi-Res audio"
         },
         "Comms": {
             "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",

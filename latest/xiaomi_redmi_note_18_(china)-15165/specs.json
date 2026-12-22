@@ -16,14 +16,15 @@
         "Body": {
             "Dimensions": "169.7 x 79.1 x 8.5 mm (6.68 x 3.11 x 0.33 in)",
             "Weight": "230 g (8.11 oz)",
-            "Build": "Glass front, plastic back, plastic frame",
+            "Build": "Glass front (Gorilla Glass 7i), plastic back, plastic frame",
             "SIM": "Nano-SIM + Nano-SIM",
-            "\u00a0": "IP65 dxust tight and water resistant (low pressure water jets)"
+            "\u00a0": "IP65 dust tight and water resistant (low pressure water jets)"
         },
         "Display": {
             "Type": "AMOLED, 120Hz, 960Hz PWM, 1800 nits (peak)",
             "Size": "7.0 inches, 118.4 cm2 (~88.2% screen-to-body ratio)",
-            "Resolution": "1080 x 2396 pixels (~375 ppi density)"
+            "Resolution": "1080 x 2396 pixels (~375 ppi density)",
+            "Protection": "Corning Gorilla Glass 7i"
         },
         "Platform": {
             "OS": "Android 17, HyperOS 4",
@@ -46,9 +47,8 @@
             "Video": "1080p@30fps"
         },
         "Sound": {
-            "Loudspeaker ": "Yes, with dual speakers",
-            "3.5mm jack ": "No",
-            "\u00a0": "24-bit/192kHz Hi-Res & Hi-Res Wireless audio"
+            "Loudspeaker ": "Yes",
+            "3.5mm jack ": "No"
         },
         "Comms": {
             "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
