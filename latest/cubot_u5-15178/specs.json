@@ -1,0 +1,60 @@
+{
+    "device_image_url": "https://fdn2.gsmarena.com/vv/bigpic/cubot-u5.jpg",
+    "specifications": {
+        "Network": {
+            "Technology": "No cellular connectivity",
+            "2G bands": " N/A",
+            "3G bands": " N/A",
+            "4G bands": " N/A",
+            "Speed": "No",
+            "GPRS": "No",
+            "EDGE": "No"
+        },
+        "Launch": {
+            "Announced": "2026, December",
+            "Status": "Available. Released 2026, December"
+        },
+        "Body": {
+            "Dimensions": "55 x 39 x 11 mm (2.17 x 1.54 x 0.43 in)",
+            "Weight": "39 g (1.38 oz)",
+            "SIM": "No",
+            "\u00a0": "1ATM dust tight and water resistant"
+        },
+        "Display": {
+            "Type": "AMOLED",
+            "Size": "1.93 inches",
+            "Resolution": "368 x 448 pixels (~300 ppi density)"
+        },
+        "Platform": {
+            "OS": "Proprietary OS"
+        },
+        "Memory": {
+            "Card slot": "No"
+        },
+        "Camera": {
+            "\u00a0": "No"
+        },
+        "Sound": {
+            "Loudspeaker ": "Yes",
+            "3.5mm jack ": "No"
+        },
+        "Comms": {
+            "WLAN": "No",
+            "Bluetooth": "5.4, A2DP, LE",
+            "Positioning": "GPS",
+            "NFC": "No",
+            "Radio": "No",
+            "USB": "No"
+        },
+        "Features": {
+            "Sensors": "Accelerometer, heart rate, SpO2",
+            "Languages": " "
+        },
+        "Battery": {
+            "Type": "Li-Po 400 mAh"
+        },
+        "Misc": {
+            "Colors": "Black, Starlight, Burgundy"
+        }
+    }
+}
