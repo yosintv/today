@@ -1,0 +1,71 @@
+{
+    "device_image_url": "https://fdn2.gsmarena.com/vv/bigpic/honor-tablet-x10-note.jpg",
+    "specifications": {
+        "Network": {
+            "Technology": "GSM / HSPA / LTE / 5G",
+            "2G bands": "GSM 850 / 900 / 1800 / 1900 ",
+            "3G bands": "HSDPA 850 / 900 / 1900 / 2100 ",
+            "4G bands": " LTE",
+            "5G bands": " SA/NSA",
+            "Speed": "HSPA, LTE, 5G"
+        },
+        "Launch": {
+            "Announced": "2026, December 26",
+            "Status": "Available. Released 2026, December 26"
+        },
+        "Body": {
+            "Dimensions": "177 x 101 x 7.9 mm (6.97 x 3.98 x 0.31 in)",
+            "Weight": "278 g (9.81 oz)",
+            "SIM": "Nano-SIM",
+            "\u00a0": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\r\nDrop resistant up to 1.8m"
+        },
+        "Display": {
+            "Type": "IPS LCD, 120Hz, 750 nits (typ)",
+            "Size": "7.5 inches, 155.1 cm2 (~86.7% screen-to-body ratio)",
+            "Resolution": "1080 x 1920 pixels, 16:9 ratio (~294 ppi density)"
+        },
+        "Platform": {
+            "OS": "Android 17, MagicOS 11",
+            "Chipset": "Qualcomm SM4450-AF Snapdragon 4 Gen 4 (4 nm)",
+            "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+            "GPU": "Adreno 613"
+        },
+        "Memory": {
+            "Card slot": "No",
+            "Internal": "128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM, 512GB 8GB RAM"
+        },
+        "Main Camera": {
+            "Single": "50 MP, f/1.8, PDAF",
+            "Features": "LED flash, HDR, panorama",
+            "Video": "1080p@30fps"
+        },
+        "Selfie camera": {
+            "Single": "5 MP, f/2.2",
+            "Video": "1080p@30fps"
+        },
+        "Sound": {
+            "Loudspeaker ": "Yes, with stereo speakers",
+            "3.5mm jack ": "Yes"
+        },
+        "Comms": {
+            "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+            "Bluetooth": "5.1, A2DP, LE, LHDC 5, ASHA",
+            "Positioning": "GPS",
+            "NFC": "Yes",
+            "Radio": "No",
+            "USB": "USB Type-C 2.0, OTG"
+        },
+        "Features": {
+            "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+        },
+        "Battery": {
+            "Type": "Li-Po 9000 mAh",
+            "Charging": "45W wired"
+        },
+        "Misc": {
+            "Colors": "Black, White, Red",
+            "Models": "HLN-AN00",
+            "Price": "About 260 EUR"
+        }
+    }
+}
